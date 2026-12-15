@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>물감 한 방울 · A Drop of Paint</title>
+<meta name="description" content="물감을 한 방울씩 섞어 같은 색을 만드는 수채화 퍼즐. App Store와 Google Play에서 무료.">
+<meta property="og:title" content="물감 한 방울 · A Drop of Paint">
+<meta property="og:description" content="물감을 한 방울씩 섞어 같은 색을 만드는 수채화 퍼즐">
+<meta property="og:image" content="https://khch71013-alt.github.io/drop/icon.png">
+<script>
+// One address for every post and profile: an Android phone goes to Google Play, an iPhone or iPad to the App Store,
+// anything else stays here with both buttons. ?stay keeps a phone here too.
+var PLAY = 'https://play.google.com/store/apps/details?id=com.dropbloom.josaek', APPLE = 'https://apps.apple.com/app/id6841333793';
+var ua = navigator.userAgent, ipad = /Macintosh/.test(ua) && navigator.maxTouchPoints > 1;
+if (!/[?&]stay/.test(location.search)) {
+  if (/Android/i.test(ua)) location.replace(PLAY);
+  else if (/iPhone|iPad|iPod/.test(ua) || ipad) location.replace(APPLE);
+}
+</script>
+<style>
+  body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; color: #4a3325; background: #fbf8f2; text-align: center; }
+  main { max-width: 420px; margin: 0 auto; padding: 56px 24px; }
+  img { width: 112px; height: 112px; border-radius: 26px; }
+  h1 { font-size: 26px; margin: 16px 0 4px; }
+  p { margin: 0 0 28px; }
+  a { display: block; margin: 12px 0; padding: 14px 16px; border-radius: 14px; background: #3f7a4a; color: #fff; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <img src="icon.png" alt="">
+  <h1 id="name">물감 한 방울</h1>
+  <p id="line">물감을 한 방울씩 섞어 같은 색을 만드는 수채화 퍼즐</p>
+  <a href="https://play.google.com/store/apps/details?id=com.dropbloom.josaek">Google Play · Android</a>
+  <a href="https://apps.apple.com/app/id6841333793">App Store · iPhone</a>
+</main>
+<script>
+var T = { en: ['A Drop of Paint', 'A watercolour puzzle: mix paint drop by drop to match the colour'],
+  ja: ['絵の具ひとしずく', '水彩絵の具をひとしずくずつ混ぜて色を合わせるパズル'],
+  zh: ['一滴顏料', '一滴一滴混合水彩顏料、調出目標顏色的益智遊戲'] };
+var l = (navigator.language || 'ko').slice(0, 2);
+if (l !== 'ko') { var t = T[l] || T.en; document.documentElement.lang = T[l] ? (l === 'zh' ? 'zh-TW' : l) : 'en'; document.getElementById('name').textContent = t[0]; document.getElementById('line').textContent = t[1]; }
+</script>
+</body>
+</html>
